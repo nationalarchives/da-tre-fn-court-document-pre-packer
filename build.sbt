@@ -13,6 +13,8 @@ dependencyOverrides ++= Seq(
   "com.fasterxml.jackson.datatype" % "jackson-datatype-jsr310"
 ).map(_ % jacksonVersion)
 
+dependencyOverrides += "com.fasterxml.jackson.core" % "jackson-annotations" % "2.23"
+
 lazy val root = project.in(file("."))
   .settings(
     name := "da-tre-fn-court-document-pre-packer",
