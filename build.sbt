@@ -3,7 +3,7 @@ import Dependencies._
 ThisBuild / scalaVersion := "2.13.18"
 ThisBuild / version := "0.1.0"
 
-val awsVersion = "2.60.2"
+val awsVersion = "2.60.3"
 val jacksonVersion = "2.23.0"
 
 dependencyOverrides ++= Seq(
