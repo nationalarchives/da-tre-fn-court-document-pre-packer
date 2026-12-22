@@ -8,7 +8,7 @@ permissions:
   id-token: write
 jobs:
   ecr-deploy:
-    uses: nationalarchives/da-tre-github-actions/.github/workflows/docker-build-and-ecr-deploy-with-wiz-scan.yml@a8f96dbf1d68407846f02613e32552e44365681c # 0.0.95
+    uses: nationalarchives/da-tre-github-actions/.github/workflows/docker-build-and-ecr-deploy-with-wiz-scan.yml@e25a5a04bf25c7079c596f80e64b73aee4a36754 # 0.0.100
 
 
     with:
